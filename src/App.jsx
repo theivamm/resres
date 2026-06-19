@@ -1,4 +1,8 @@
 import './App.css'
+import banner01 from '/images/banner01.jpeg'
+import banner02 from '/images/banner02.jpeg'
+import banner03 from '/images/banner03.jpeg'
+import logoNegro from '/images/logo-negro.png'
 
 function App() {
   return (
@@ -6,9 +10,9 @@ function App() {
       {/* HERO */}
       <section className="hero">
         <div className="hero-overlay" />
-        <div className="hero-bg" />
+        <img alt="" className="hero-bg" src={banner01} />
         <div className="hero-content">
-          <img src="/images/logo-negro.png" alt="RESRES" className="hero-logo" />
+          <img src={logoNegro} alt="RESRES" className="hero-logo" />
           <h1 className="hero-title">Construir valor inmobiliario empieza antes de vender.</h1>
           <p className="hero-subtitle">
             Antes de vender. Antes de construir.<br />
@@ -68,12 +72,12 @@ function App() {
           <p className="stat-label">en proyectos activos</p>
           <div className="proyectos-grid">
             {[
-              { nombre: 'Framework', monto: '5.300.000', img: 'banner03' },
-              { nombre: 'Unión Plaza (San Lorenzo)', monto: '5.400.000', img: 'banner02' },
-              { nombre: 'Unión 512', monto: '2.500.000', img: 'banner01' },
+              { nombre: 'Framework', monto: '5.300.000', img: banner03 },
+              { nombre: 'Unión Plaza (San Lorenzo)', monto: '5.400.000', img: banner02 },
+              { nombre: 'Unión 512', monto: '2.500.000', img: banner01 },
             ].map((p) => (
               <div className="proyecto-card" key={p.nombre}>
-                <div className="proyecto-img" style={{ backgroundImage: `url(/images/${p.img}.jpeg)` }} />
+                <div className="proyecto-img" style={{ backgroundImage: `url(${p.img})` }} />
                 <div className="proyecto-info">
                   <h3 className="proyecto-nombre">{p.nombre}</h3>
                   <p className="proyecto-monto">{p.monto} USD <span className="proyecto-volumen">volumen de venta</span></p>
@@ -145,7 +149,7 @@ function App() {
       {/* FOOTER */}
       <footer className="footer">
         <div className="content">
-          <img src="/images/logo-negro.png" alt="RESRES" className="footer-logo" />
+          <img src={logoNegro} alt="RESRES" className="footer-logo" />
           <p className="footer-text">© 2026 RESRES — Todos los derechos reservados.</p>
         </div>
       </footer>

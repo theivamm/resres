@@ -24,7 +24,10 @@ input, select, textarea, button { font: inherit; }
 .hero-bg {
   position: absolute;
   inset: 0;
-  background: url('/images/banner01.jpeg') center center / cover no-repeat;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
   filter: brightness(0.35);
   z-index: 0;
 }
