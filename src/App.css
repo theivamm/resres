@@ -1,0 +1,365 @@
+/* RESET */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { font-family: 'Inter', sans-serif; background: #f7f8f9; color: #000; line-height: 1.5; }
+img { max-width: 100%; height: auto; display: block; }
+a { text-decoration: none; color: inherit; }
+input, select, textarea, button { font: inherit; }
+
+/* CONTAINER */
+.app { max-width: 100%; background: #f7f8f9; }
+.content { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+/* ========== HERO ========== */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 24px;
+  overflow: hidden;
+}
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background: url('/images/banner01.jpeg') center center / cover no-repeat;
+  filter: brightness(0.35);
+  z-index: 0;
+}
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(78,27,23,0.7) 0%, rgba(0,0,0,0.6) 100%);
+  z-index: 1;
+}
+.hero-content { position: relative; z-index: 2; max-width: 800px; margin: 0 auto; }
+.hero-logo { width: 140px; margin: 0 auto 32px; filter: brightness(0) invert(1); }
+.hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  font-weight: 900;
+  color: #fff;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+.hero-subtitle {
+  font-size: 14px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.85);
+  line-height: 1.6;
+}
+
+/* ========== PUENTE ========== */
+.puente {
+  background: #4e1b17;
+  padding: 60px 0;
+  text-align: center;
+}
+.puente-text {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.3;
+}
+.puente-text-accent { color: #da2031; }
+
+/* ========== QUÉ HACEMOS ========== */
+.que-hacemos {
+  padding: 60px 0;
+  text-align: center;
+  background: #fff;
+}
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 16px;
+}
+.section-body {
+  font-size: 15px;
+  color: #444;
+  line-height: 1.6;
+}
+.que-hacemos .section-title { margin-bottom: 20px; }
+
+/* ========== VALOR ========== */
+.valor {
+  padding: 60px 0;
+  text-align: center;
+  background: #f7f8f9;
+}
+.valor .section-title { margin-bottom: 32px; }
+.pilares-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.pilar-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.pilar-card:hover { border-color: #da2031; box-shadow: 0 2px 12px rgba(218,32,49,0.1); }
+.pilar-icon {
+  font-size: 32px;
+  line-height: 1;
+}
+.pilar-label {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #222;
+}
+
+/* ========== RESPALDO ========== */
+.respaldo {
+  padding: 60px 0;
+  text-align: center;
+  background: #fff;
+}
+.respaldo .section-title { margin-bottom: 24px; }
+.stat-large {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  font-weight: 900;
+  color: #da2031;
+  line-height: 1.1;
+}
+.stat-label {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 32px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.proyectos-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+.proyecto-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+.proyecto-img {
+  width: 100%;
+  height: 240px;
+  background-size: cover;
+  background-position: center;
+}
+.proyecto-info {
+  padding: 18px 20px;
+}
+.proyecto-nombre {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.proyecto-monto {
+  font-size: 18px;
+  font-weight: 700;
+  color: #da2031;
+}
+.proyecto-volumen {
+  font-size: 12px;
+  font-weight: 400;
+  color: #888;
+}
+.aliados-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+.aliados-grid {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.aliado-logo {
+  font-size: 14px;
+  font-weight: 600;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 8px 16px;
+  background: #f7f8f9;
+  border-radius: 4px;
+}
+
+/* ========== CTA 1 ========== */
+.cta-section {
+  padding: 40px 0;
+  background: #f7f8f9;
+}
+.cta-button {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+  min-height: 48px;
+  line-height: 48px;
+  text-align: center;
+  background: #a98251;
+  color: #000;
+  font-weight: 700;
+  font-size: 16px;
+  border-radius: 4px;
+  transition: opacity 0.2s;
+}
+.cta-button:hover { opacity: 0.85; }
+
+/* ========== FORMULARIO ========== */
+.form-section {
+  padding: 60px 0;
+  background: #fff;
+}
+.form-intro {
+  font-size: 14px;
+  color: #444;
+  text-align: center;
+  margin-bottom: 32px;
+  line-height: 1.6;
+}
+.form { display: flex; flex-direction: column; gap: 16px; }
+.form-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #222;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.form-input {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 15px;
+  background: #f7f8f9;
+  transition: border-color 0.2s;
+}
+.form-input:focus {
+  outline: none;
+  border-color: #da2031;
+}
+.form-select { appearance: none; background: #f7f8f9 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23000' d='M6 8L1 3h10z'/%3E%3C/svg%3E") right 12px center no-repeat; }
+.form-textarea { min-height: 80px; resize: vertical; }
+.form-submit {
+  width: 100%;
+  min-height: 48px;
+  background: #da2031;
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.form-submit:hover { opacity: 0.85; }
+.form-micro {
+  text-align: center;
+  font-size: 12px;
+  color: #888;
+  margin-top: 16px;
+}
+
+/* ========== CTA 2 ========== */
+.cta2-section {
+  padding: 48px 0;
+  text-align: center;
+  background: #f7f8f9;
+}
+.cta2-section .content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+.cta2-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.cta2-button {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  min-height: 48px;
+  line-height: 48px;
+  text-align: center;
+  background: #4e1b17;
+  color: #fff;
+  font-weight: 600;
+  font-size: 15px;
+  border-radius: 4px;
+  transition: opacity 0.2s;
+}
+.cta2-button:hover { opacity: 0.85; }
+.cta2-button-outline {
+  background: transparent;
+  border: 2px solid #4e1b17;
+  color: #4e1b17;
+  line-height: 44px;
+}
+
+/* ========== FOOTER ========== */
+.footer {
+  background: #4e1b17;
+  padding: 32px 0;
+  text-align: center;
+}
+.footer-logo {
+  width: 100px;
+  margin: 0 auto 12px;
+  filter: brightness(0) invert(1);
+}
+.footer-text {
+  font-size: 12px;
+  color: rgba(255,255,255,0.7);
+}
+
+/* ========== RESPONSIVE — TABLET & UP ========== */
+@media (min-width: 768px) {
+  .hero-title { font-size: 42px; }
+  .hero-subtitle { font-size: 16px; }
+  .hero-logo { width: 180px; }
+  .puente-text { font-size: 34px; }
+  .section-title { font-size: 28px; }
+  .section-body { font-size: 17px; }
+  .pilares-grid { grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .pilar-card { padding: 28px 16px; }
+  .pilar-label { font-size: 14px; }
+  .stat-large { font-size: 56px; }
+  .proyectos-grid { flex-direction: row; gap: 20px; }
+  .proyecto-card { flex: 1; }
+  .proyecto-img { height: 280px; }
+  .form-section .content { max-width: 640px; }
+}
+
+/* ========== RESPONSIVE — DESKTOP ========== */
+@media (min-width: 1024px) {
+  .hero-title { font-size: 52px; }
+  .hero-subtitle { font-size: 18px; }
+  .hero-logo { width: 200px; }
+  .puente-text { font-size: 42px; }
+  .section-title { font-size: 32px; }
+}
